@@ -1,5 +1,4 @@
 {
-  "functions": { "api/[...path].js": { "maxDuration": 30 } },
   "headers": [
     {
       "source": "/(.*)",
